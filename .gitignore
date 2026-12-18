@@ -1,0 +1,23 @@
+# PSoC Creator generated files
+**/CortexM0/
+**/codegentemp/
+**/Generated_Source/
+**/Export/
+*.cycdx
+*.cyfit
+*.rpt
+*_timing.html
+*.log
+
+# Local workspace and per-user project settings
+*.cywrk.*
+*.cyprj.*
+
+# Build outputs
+*.elf
+*.hex
+*.map
+*.lst
+*.o
+*.a
+*.d
